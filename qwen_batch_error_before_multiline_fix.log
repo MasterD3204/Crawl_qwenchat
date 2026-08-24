@@ -1,0 +1,70 @@
+Lỗi lần 1/3: TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff629fb0d25+155a5]
+	chromedriver!GetHandleVerifier [0x7ff629fb0d80+15600]
+	chromedriver!(No symbol) [0x7ff629b0594d]
+	chromedriver!(No symbol) [0x7ff629b608e9]
+	chromedriver!(No symbol) [0x7ff629b60bec]
+	chromedriver!(No symbol) [0x7ff629bb1437]
+	chromedriver!(No symbol) [0x7ff629bae01b]
+	chromedriver!(No symbol) [0x7ff629b52e6c]
+	chromedriver!(No symbol) [0x7ff629b53d93]
+	chromedriver!GetHandleVerifier [0x7ff62a596431+5facb1]
+	chromedriver!GetHandleVerifier [0x7ff62a590a9b+5f531b]
+	chromedriver!GetHandleVerifier [0x7ff62a5b5865+61a0e5]
+	chromedriver!GetHandleVerifier [0x7ff629fcdace+3234e]
+	chromedriver!GetHandleVerifier [0x7ff629fd661c+3ae9c]
+	chromedriver!GetHandleVerifier [0x7ff629fbab74+1f3f4]
+	chromedriver!GetHandleVerifier [0x7ff629fbad04+1f584]
+	chromedriver!GetHandleVerifier [0x7ff629f9d9d7+2257]
+	KERNEL32!BaseThreadInitThunk [0x7ff9ba69e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9bb98ad6c+2c]
+
+Lỗi lần 1/3: InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=150.0.7871.187); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff629fb0d25+155a5]
+	chromedriver!GetHandleVerifier [0x7ff629fb0d80+15600]
+	chromedriver!(No symbol) [0x7ff629b0594d]
+	chromedriver!(No symbol) [0x7ff629af1102]
+	chromedriver!(No symbol) [0x7ff629b1704c]
+	chromedriver!(No symbol) [0x7ff629b90790]
+	chromedriver!(No symbol) [0x7ff629bad902]
+	chromedriver!(No symbol) [0x7ff629b52e6c]
+	chromedriver!(No symbol) [0x7ff629b53d93]
+	chromedriver!GetHandleVerifier [0x7ff62a596431+5facb1]
+	chromedriver!GetHandleVerifier [0x7ff62a590a9b+5f531b]
+	chromedriver!GetHandleVerifier [0x7ff62a5b5865+61a0e5]
+	chromedriver!GetHandleVerifier [0x7ff629fcdace+3234e]
+	chromedriver!GetHandleVerifier [0x7ff629fd661c+3ae9c]
+	chromedriver!GetHandleVerifier [0x7ff629fbab74+1f3f4]
+	chromedriver!GetHandleVerifier [0x7ff629fbad04+1f584]
+	chromedriver!GetHandleVerifier [0x7ff629f9d9d7+2257]
+	KERNEL32!BaseThreadInitThunk [0x7ff9ba69e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9bb98ad6c+2c]
+
+Lỗi lần 2/3: InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=150.0.7871.187); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff629fb0d25+155a5]
+	chromedriver!GetHandleVerifier [0x7ff629fb0d80+15600]
+	chromedriver!(No symbol) [0x7ff629b0594d]
+	chromedriver!(No symbol) [0x7ff629af1102]
+	chromedriver!(No symbol) [0x7ff629b1704c]
+	chromedriver!(No symbol) [0x7ff629b90790]
+	chromedriver!(No symbol) [0x7ff629bad902]
+	chromedriver!(No symbol) [0x7ff629b52e6c]
+	chromedriver!(No symbol) [0x7ff629b53d93]
+	chromedriver!GetHandleVerifier [0x7ff62a596431+5facb1]
+	chromedriver!GetHandleVerifier [0x7ff62a590a9b+5f531b]
+	chromedriver!GetHandleVerifier [0x7ff62a5b5865+61a0e5]
+	chromedriver!GetHandleVerifier [0x7ff629fcdace+3234e]
+	chromedriver!GetHandleVerifier [0x7ff629fd661c+3ae9c]
+	chromedriver!GetHandleVerifier [0x7ff629fbab74+1f3f4]
+	chromedriver!GetHandleVerifier [0x7ff629fbad04+1f584]
+	chromedriver!GetHandleVerifier [0x7ff629f9d9d7+2257]
+	KERNEL32!BaseThreadInitThunk [0x7ff9ba69e957+17]
+	ntdll!RtlUserThreadStart [0x7ff9bb98ad6c+2c]
+

@@ -1,0 +1,491 @@
+Root: C:\Users\LongPH-Laptop\Documents\dqdung\ASR_data\0\release1\train\0
+Tổng WAV: 4356 | Đã xong: 1 | Sẽ chạy lượt này: 4355
+Output: C:\Users\LongPH-Laptop\Documents\dqdung\ASR_data\results.txt
+Checkpoint: C:\Users\LongPH-Laptop\Documents\dqdung\ASR_data\0\release1\train\0\.qwen_batch_checkpoint.json
+
+[2/4356] 0/0-0-11.wav
+
+Trình duyệt đã mở. Hãy bấm Log in và tự đăng nhập bằng Google/Gmail.
+Script sẽ tự chạy tiếp sau khi nhận ra đăng nhập (chờ tối đa 20 phút).
+Đã nhận ra phiên đăng nhập.
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-11.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-11 Còn riêng phần vỉa hè thì có những nơi huy động nhân dân cùng làm, thành phố ủng hộ gạch.
+
+[3/4356] 0/0-0-13.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-13.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-13 Thưa quý vị và các bạn, chúng tôi đang có mặt tại cổng chợ trung tâm thành phố Việt Trì.
+
+[4/4356] 0/0-0-30.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-30.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-30 nên là con đường giao thông này nó không đảm bảo lắm
+
+[5/4356] 0/0-0-32.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-32.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-32 Nhân dân cùng với nhà nước đã giải tỏa được cái chợ, khai trương được hơn một năm nay rồi.
+
+[6/4356] 0/0-0-33.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-33.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-33 thì bây giờ đường lối đi lại thoáng đãng
+
+[7/4356] 0/0-0-34.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-34.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-34 hè phố được mở mang
+
+[8/4356] 0/0-0-41.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-41.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-41 Đây thấy xóm mười mấy người, không như ngày xưa.
+
+[9/4356] 0/0-0-42.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-42.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-42 Ngày xưa bảo là thôi thì mặc kệ nó thế nào thì thế, nhưng bây giờ thì...
+
+[10/4356] 0/0-0-50.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-50.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-50 Nói chung là gần gấp đôi thu nhập bình quân của tỉnh.
+
+[11/4356] 0/0-0-54.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-0-54.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-0-54 Và là một trong những trung tâm của vùng núi phía Bắc, được nhân dân
+
+[12/4356] 1/0-1-4.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-1-4.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-1-4 hoặc ứng dụng NCOVI, Bluezone khi ra ngoài.
+
+[13/4356] 1/0-1-8.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-1-8.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-1-8 Xin lỗi, tôi không thể thực hiện yêu cầu này.
+
+[14/4356] 3/0-3-0.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-3-0.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-3-0 của các dân tộc Tày, Nùng, Dao, Lô Lô, Mông, Sán Dìu và đạt được nhiều huân huy chương, giải thưởng cao quý. Các tác phẩm múa do ông dàn dựng luôn được xây dựng từ chính những thói quen sinh hoạt, nét sinh hoạt văn hóa của đồng bào các dân tộc ở những nơi mà ông từng đặt chân tới.
+
+[15/4356] 3/0-3-1.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-3-1.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-3-1 Những bông đỏ của rừng là một tác phẩm được Nghệ sĩ Nhân dân Lê Khình dàn dựng vào năm 2000.
+
+[16/4356] 3/0-3-6.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-3-6.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-3-6 Ấn tượng về một nghệ sĩ người dân tộc luôn tràn đầy năng lượng mãi in đậm trong những người bạn, người đồng nghiệp từng có dịp làm việc với ông. Chia sẻ với chúng tôi, nhạc sĩ Phó Đức Phương không...
+
+[17/4356] 4/0-4-6.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-4-6.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-4-6 Cùng nhóm này còn có các bệnh cúm A/H5N1, dịch hạch, đậu mùa, sốt xuất huyết, tả v.v.
+
+[18/4356] 4/0-4-22.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-4-22.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-4-22 (Lưu ý: Câu văn bạn cung cấp bị ngắt quãng ở cuối. Nếu bạn có nội dung đầy đủ hoặc file âm thanh cụ thể, hãy cung cấp thêm để tôi hỗ trợ chuyển ngữ chính xác hơn.)
+
+[19/4356] 4/0-4-23.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-4-23.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-4-23 Đỗ Văn Dũng, Trưởng khoa Y tế Công cộng, Đại học Y Dược Thành phố Hồ Chí Minh: Bên cạnh thuốc điều trị...
+
+[20/4356] 4/0-4-33.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-4-33.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-4-33 Bàn luận về vấn đề này, Tổng Giám đốc WHO Tedros Adhanom Ghebreyesus cho biết:
+
+[21/4356] 5/0-5-0.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-5-0.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-5-0 Nạn nhân là bà Trần Thị Tranh sinh năm 1962 ở huyện Ea Kar, tỉnh Đắk Lắk, đang làm điều dưỡng tại bệnh viện...
+
+[22/4356] 5/0-5-1.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-5-1.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-5-1 đa khoa khu vực 333 ở huyện Eak. Theo một số người dân cho biết vào khoảng 5 giờ sáng họ phát hiện bà Tranh nằm úp bên mặt lề đường quốc lộ 26, trên đầu và thân người có nhiều vết thương lớn.
+
+[23/4356] 7/0-7-21.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-7-21.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-7-21 Đấy là cái khái niệm mà ngoại giao cây tre.
+
+[24/4356] 7/0-7-22.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-7-22.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-7-22 Cây tre của Việt Nam, cơ bản của nó là cái gốc là nó phải vững.
+
+[25/4356] 7/0-7-24.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-7-24.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-7-24 Chúng ta giữ vững được cái gốc của cây tre, để chúng ta ứng biến ở cái phần ngọn.
+
+[26/4356] 7/0-7-38.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-7-38.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-7-38 Và Việt Nam là muốn làm bạn với tất cả các nước, các đối tác.
+
+[27/4356] 7/0-7-39.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-7-39.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-7-39 Và trên cơ sở đấy là không can thiệp vào công việc nội bộ, trên cơ sở tôn trọng độc lập tự chủ.
+
+[28/4356] 7/0-7-40.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-7-40.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-7-40 Trật tự thế giới hiện nay
+
+[29/4356] 8/0-8-9.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-9.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-9 bởi việc đi lại tại những địa điểm trên sẽ không xảy ra tình trạng tụ tập đông người
+
+[30/4356] 8/0-8-20.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-20.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-20 Mặc dù vẫn còn nguy cơ, nhưng Hà Nội nên mạnh dạn nới lỏng các hoạt động.
+
+[31/4356] 8/0-8-40.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-40.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-40 Đặc biệt là nhóm học sinh tiểu học.
+
+[32/4356] 8/0-8-44.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-44.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-44 Ông Vũ nói:
+
+[33/4356] 8/0-8-51.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-51.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-51 Tuy nhiên, ông thừa nhận việc học sinh chưa được tiêm vắc-xin có thể là rào cản lớn khiến lãnh đạo thành phố băn khoăn khi cho họ học tập trung.
+
+[34/4356] 8/0-8-68.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-68.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-68 Ông Vũ cho biết, vừa qua Hà Nội đã khống chế để dịch không bùng phát.
+
+[35/4356] 8/0-8-80.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-80.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-80 Có nhiều công trình kinh tế trọng điểm.
+
+[36/4356] 8/0-8-83.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-83.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-83 Chỉ những vùng phong tỏa mới phải thực hiện nghiêm ngặt.
+
+[37/4356] 8/0-8-88.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-88.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-88 Để khi mở dịch vẫn kiểm soát được nhưng không bùng phát lên, ông Phu nói.
+
+[38/4356] 8/0-8-100.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-100.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-100 Thường xuyên xét nghiệm định kỳ, đột xuất.
+
+[39/4356] 8/0-8-107.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-107.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-107 Hiện tại thành phố Hà Nội cơ bản kiểm soát tốt tình hình dịch bệnh, kịp thời khoanh vùng đúng và trúng các đối tượng nguy cơ cao. Các khu vực nguy cơ rất cao và nguy cơ cao đã dần được kiểm soát.
+
+[40/4356] 8/0-8-108.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-108.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-108 qua các biện pháp cách ly và xét nghiệm diện rộng. Do vậy, nhiều ý kiến cho rằng Hà Nội nên xem xét tiếp tục nới lỏng các hoạt động để phục vụ nhu cầu người dân cũng như phát triển kinh tế.
+
+[41/4356] 8/0-8-109.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-109.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-109 tế xã hội, đảm bảo thành quả phòng chống dịch là cần thiết trong tình hình mới. Thưa quý vị, những thông tin thời sự mới nhất trên địa bàn khu vực Hà Nội và cả nước sẽ được Báo Sức khỏe và Đời sống liên tục cập nhật.
+
+[42/4356] 8/0-8-110.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-8-110.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-8-110 tiếp tục cập nhật. quý vị đừng quên ấn like, subscribe ủng hộ kênh của chúng tôi.
+
+[43/4356] 9/0-9-15.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+
+Trình duyệt đã mở. Hãy bấm Log in và tự đăng nhập bằng Google/Gmail.
+Script sẽ tự chạy tiếp sau khi nhận ra đăng nhập (chờ tối đa 20 phút).
+Đã nhận ra phiên đăng nhập.
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-15.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-15 Mở cửa trở lại để đón khách thập phương đến du xuân chiêm bái.
+
+[44/4356] 9/0-9-29.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-29.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-29 Dịp đầu năm này cũng là mùa lễ hội Côn Sơn - Kiếp Bạc, Công an thành phố Chí Linh đã tăng cường phối hợp.
+
+[45/4356] 9/0-9-37.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-37.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-37 từ các hộ kinh doanh buôn bán xung quanh khu di tích qua hệ thống loa phát thanh của khu di tích và địa phương.
+
+[46/4356] 9/0-9-40.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-40.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-40 Công tác lễ hội mùa xuân vừa rồi thì việc phòng cháy chữa cháy của tôi thì được Công an Phòng cháy chữa cháy Công an tỉnh Hải Dương.
+
+[47/4356] 9/0-9-48.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-48.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-48 Khi bà con kinh doanh ở đây, mỗi hộ kinh doanh đều có một bình chữa cháy, gồm cả bình khí và bình bột, đều đầy đủ hết.
+
+[48/4356] 9/0-9-49.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-49.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-49 Trước khi bà con dựng quán ở đây là ban quản lý di tích cũng đã ra hướng dẫn bà con.
+
+[49/4356] 9/0-9-56.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-56.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-56 Thủ tướng Chính phủ Phạm Minh Chính vừa ký ban hành công điện về việc đảm bảo cung ứng xăng dầu cho thị trường trong nước.
+
+[50/4356] 9/0-9-58.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-58.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-58 Quyết liệt trong công tác điều hành cân đối cung cầu thị trường xăng dầu theo thẩm quyền.
+
+[51/4356] 9/0-9-61.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-61.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-61 Các cửa hàng kinh doanh xăng dầu trên toàn quốc để kịp thời phát hiện và kiên quyết xử lý nghiêm minh.
+
+[52/4356] 9/0-9-62.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-62.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-62 Đối với các hành vi gom hàng nhằm trục lợi và các hành vi khác.
+
+[53/4356] 9/0-9-64.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-64.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-64 Thông qua nghiệp vụ cấp, đổi, cấp lại căn cước công dân.
+
+[54/4356] 9/0-9-66.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-66.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-66 làm căn cước công dân gắn chip với thông tin như số điện thoại, hòm thư điện tử.
+
+[55/4356] 9/0-9-67.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-67.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-67 Trường hợp muốn đăng ký tích hợp các thông tin hiển thị trên ứng dụng định danh điện tử quốc gia.
+
+[56/4356] 9/0-9-68.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-68.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-68 Các giấy tờ như giấy phép lái xe, đăng ký xe, bảo hiểm xã hội, bảo hiểm y tế.
+
+[57/4356] 9/0-9-92.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-9-92.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-9-92 8 đối tượng tụ tập sử dụng trái phép chất ma túy tại một căn nhà thuộc ấp 2, xã Xuân Hưng.
+
+[58/4356] 10/0-10-3.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-10-3.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-10-3 Mời quý vị cùng theo dõi ghi nhận ngay sau đây của nhóm phóng viên thời sự.
+
+[59/4356] 10/0-10-9.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-10-9.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-10-9 Công điện của Ủy ban nhân dân tỉnh và chỉ đạo của thành phố Chí Linh.
+
+[60/4356] 10/0-10-10.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-10-10.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-10-10 Đến bây giờ là từ trên cho đến cấp cơ sở là đang chỉ đạo là người dân.
+
+[61/4356] 10/0-10-12.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-10-12.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-10-12 Hai nữa là từ cái sát khuẩn, đeo khẩu trang và...
+
+[62/4356] 10/0-10-27.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-10-27.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-10-27 Mọi năm thì gần Tết đến nơi thì mọi người cũng chuẩn bị tất bật rồi.
+
+[63/4356] 10/0-10-30.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-10-30.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-10-30 Các nơi cả nước động viên thì chúng tôi cũng cảm thấy được an ủi.
+
+[64/4356] 11/0-11-2.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-11-2.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-11-2 Thông tin mới nhất về vụ việc sát hại cháu bé 20 ngày...
+
+[65/4356] 11/0-11-3.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-11-3.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-11-3 Công an thành phố Hà Nội vừa triệt phá thành công 7 đường dây trộm cắp, tiêu thụ hơn 600 xe máy sang Trung Quốc và Campuchia.
+
+[66/4356] 11/0-11-7.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-11-7.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-11-7 Castro, Bí thư thứ nhất Ban Chấp hành Trung ương Đảng, Chủ tịch Hội đồng Nhà nước và Hội đồng Bộ trưởng Cuba, đã tiếp thân mật đồng chí Thượng tướng Tô Lâm.
+
+[67/4356] 11/0-11-22.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-11-22.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-11-22 Cũng trong sáng nay, đoàn đại biểu Đảng ủy Công an Trung ương và lãnh đạo Bộ Công an do Thượng tướng Nguyễn Văn Thành, Ủy viên Trung ương Đảng, Thứ trưởng Bộ Công an dẫn đầu đã đến Đại sứ quán nước Cộng hòa Dân chủ Nhân dân Lào tại Hà Nội chúc mừng 42 năm Ngày Quốc khánh Cộng hòa Dân...
+
+[68/4356] 11/0-11-23.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+
+Trình duyệt đã mở. Hãy bấm Log in và tự đăng nhập bằng Google/Gmail.
+Script sẽ tự chạy tiếp sau khi nhận ra đăng nhập (chờ tối đa 20 phút).
+Đã nhận ra phiên đăng nhập.
+Model đang hiển thị: Qwen3.8-Max
+
+Trình duyệt đã mở. Hãy bấm Log in và tự đăng nhập bằng Google/Gmail.
+Script sẽ tự chạy tiếp sau khi nhận ra đăng nhập (chờ tối đa 20 phút).
+Đã nhận ra phiên đăng nhập.
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.

@@ -1,0 +1,796 @@
+Root: C:\Users\LongPH-Laptop\Documents\dqdung\ASR_data\0\release1\train\0
+Tổng WAV: 4356 | Đã xong: 86 | Sẽ chạy lượt này: 4270
+Output: C:\Users\LongPH-Laptop\Documents\dqdung\ASR_data\results.txt
+Checkpoint: C:\Users\LongPH-Laptop\Documents\dqdung\ASR_data\0\release1\train\0\.qwen_batch_checkpoint.json
+
+[87/4356] 11/0-11-57.wav
+
+Trình duyệt đã mở. Hãy bấm Log in và tự đăng nhập bằng Google/Gmail.
+Script sẽ tự chạy tiếp sau khi nhận ra đăng nhập (chờ tối đa 20 phút).
+Đã nhận ra phiên đăng nhập.
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-11-57.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-11-57 riêng biệt mà ta cần phải trân quý và giữ gìn. Và để bảo tồn, giữ gìn và phát huy nghề dệt chiếu lâu đời tại Cẩm Nê, người dân nơi đây cũng mong mỏi chính quyền và thành phố sẽ có một hướng đi mới để giúp người dân có thể khôi phục lại được nghề truyền thống.
+
+[88/4356] 11/0-11-58.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-11-58.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-11-58 và Cẩm Nê sẽ trở thành điểm đến văn hóa của khách du lịch trong nước và thế giới.
+
+[89/4356] 12/0-12-0.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-12-0.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-12-0 Cơ quan Cảnh sát điều tra Công an quận Cái Răng, thành phố Cần Thơ vừa khởi tố Nguyễn Hoài Vương.
+
+[90/4356] 12/0-12-1.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-12-1.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-12-1 trú tại huyện Phong Điền, thành phố Cần Thơ về hành vi chống người thi hành công vụ.
+
+[91/4356] 13/0-13-13.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-13-13.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-13-13 cũng mát mẻ và có mưa rải rác
+
+[92/4356] 13/0-13-17.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-13-17.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-13-17 gây nên là dông lốc, gió giật, sạt lở đất cũng như là ngập úng.
+
+[93/4356] 13/0-13-18.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-13-18.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-13-18 Xuôi xuống khu vực Trung Bộ, các tỉnh từ Thanh Hóa trở vào đến Thừa Thiên Huế.
+
+[94/4356] 13/0-13-39.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-13-39.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-13-39 cũng có kiểu thời tiết giống
+
+[95/4356] 13/0-13-43.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-13-43.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-13-43 Nhiệt độ là từ 31.
+
+[96/4356] 13/0-13-44.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-13-44.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-13-44 đến 34 độ trong cả ba ngày tới.
+
+[97/4356] 14/0-14-5.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-5.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-5 Quy định tại khoản 2 Điều 356 Bộ luật Hình sự.
+
+[98/4356] 14/0-14-20.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-20.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-20 Cụ thể, tiến hành kiểm tra hành chính tại ba phòng 1407, 1920 và 20...
+
+[99/4356] 14/0-14-26.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-26.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-26 Tăng vật thu giữ gồm 5 bịch ni lông có chứa tinh thể màu trắng nghi là ma túy.
+
+[100/4356] 14/0-14-56.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-56.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-56 đến tháng 2 năm 2021, Hạng A Thành và Hạng A Ký
+
+[101/4356] 14/0-14-57.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-57.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-57 đến khu vực Lô 1, Khoảnh 6, Tiểu khu 94, rừng phòng hộ.
+
+[102/4356] 14/0-14-59.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-59.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-59 đã dùng dao phát quang tổng diện tích là
+
+[103/4356] 14/0-14-60.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-60.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-60 6.445 mét vuông
+
+[104/4356] 14/0-14-64.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-64.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-64 Bị cáo Hạng A Thành và Hạng A Ký, mỗi bị cáo một năm tù giam.
+
+[105/4356] 14/0-14-78.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-78.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-78 Cẩm Nê là kinh nghiệm, là bí quyết của người thợ và họ còn thổi vào sản phẩm ấy cả tâm hồn. Chính vì vậy, làng chiếu Cẩm Nê cũng chứa đựng trong mình những giá trị văn...
+
+[106/4356] 14/0-14-94.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-94.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-94 Tại Diễn đàn Đầu tư Đà Nẵng 2022 do Thành ủy và Ủy ban nhân dân thành phố Đà Nẵng tổ chức.
+
+[107/4356] 14/0-14-98.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-98.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-98 Cơ hội đầu tư của thành phố Đà Nẵng để các doanh nghiệp, nhà đầu tư trong và ngoài nước.
+
+[108/4356] 14/0-14-110.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-110.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-110 thì chúng tôi muốn là các bạn đầu tư, đầu tư nhiều hơn nữa với một cái sự chân thành, sự tin cậy và trách nhiệm với nhau. Và chúng ta cùng nhau để chiến thắng. Và rất mong các bạn phải cùng chúng tôi hoàn thiện một cái thể chế kinh tế thị trường định hướng
+
+[109/4356] 14/0-14-111.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-111.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-111 Chủ nghĩa rất mong các bạn cùng với chúng tôi xây dựng một nền kinh tế độc lập tự chủ nhưng mà chủ động tích cực hội nhập quốc tế. Tại diễn đàn, thành phố Đà Nẵng đã công bố thông tin về tiến độ lập
+
+[110/4356] 14/0-14-112.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-112.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-112 quy hoạch phân khu theo điều chỉnh quy hoạch chung Đà Nẵng đến năm 2030, tầm nhìn đến năm 20...
+
+[111/4356] 14/0-14-121.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-121.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-121 trong nước và nước ngoài với tổng mức đầu tư đề xuất 5,6 tỷ đô la Mỹ.
+
+[112/4356] 14/0-14-135.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-135.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-135 Một trong những nội dung quan trọng
+
+[113/4356] 14/0-14-136.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-136.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-136 tầm quan trọng của công tác xây dựng, chỉnh đốn Đảng
+
+[114/4356] 14/0-14-165.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-165.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-165 Cẩm Nê là kinh nghiệm, là bí quyết của người thợ và họ còn thổi vào sản phẩm ấy cả tâm hồn. Chính vì vậy, làng chiếu Cẩm Nê cũng chứa đựng trong mình những giá trị văn...
+
+[115/4356] 14/0-14-167.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-167.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-167 thì có cái tính răn đe đối với các chi bộ trực thuộc đảng bộ công an quận
+
+[116/4356] 14/0-14-186.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-186.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-186 Cái điều thứ hai, thông qua xử lý kịp thời công minh cũng là thể hiện một cái lòng trung thành của công an đối với Đảng, đối với nhân dân. Gián tiếp lực lượng công an đã báo cáo với Đảng, với nhân dân: Chúng tôi sẽ làm trong sạch bộ máy, đã làm, đang làm trong sạch bộ máy. Chỉ có làm trong sạch bộ máy mới hoàn thành xuất sắc nhiệm vụ. Hơn ai hết, đây là những lực lượng...
+
+[117/4356] 14/0-14-187.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-187.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-187 phải luôn luôn thể hiện mình là cái người tiên phong trong cái cuộc đấu tranh để mà ngăn chặn cái suy thoái tư tưởng chính trị đạo đức lối sống, trong cái cuộc đấu tranh để chống tham nhũng tiêu cực. Và cũng hơn ai hết, mình phải là một cái lực lượng mà luôn luôn lấy danh dự phẩm chất theo tinh thần của một cán bộ công an nhân dân cách mạng để mà thực hiện. Và trong sáu điều bác hồ dạy thì...
+
+[118/4356] 14/0-14-188.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-188.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-188 Đối với lực lượng công an nhân dân thì chúng ta thấy là trước hết để làm thật tốt đối với những cái nhiệm vụ mà chống tiêu cực, lãng phí thì đối với tự mình là phải là một cái cán bộ mẫu mực và gương mẫu là cái điều trước hết.
+Kết luận số 21 là cơ sở để Đảng bộ Công an Trung ương nỗ lực phát huy vai trò là thanh bảo kiếm trong xây dựng chỉnh đốn Đảng và hệ thống chính trị, tiếp tục đẩy mạnh phòng ngừa, kiên quyết đấu tranh ngăn chặn các biểu hiện suy thoái, khắc phục được những hạn chế khuyết điểm, loại bỏ được những phần tử thoái hóa biến chất, làm trong sạch đội ngũ cán bộ, đảng viên trong lực lượng công an nhân dân.
+
+[119/4356] 14/0-14-189.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-189.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-189 Thực hiện Kết luận 21 đến nay, với nhiều giải pháp đồng bộ mang tính đột phá, Đảng bộ Công an Trung ương đã tạo được những chuyển...
+
+[120/4356] 14/0-14-190.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-190.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-190 chuyển biến mạnh mẽ trong công tác xây dựng, chỉnh đốn Đảng trong toàn lực lượng. Các cấp ủy và đảng viên, cán bộ chiến sĩ nhận thức sâu sắc hơn về nguy cơ suy thoái, tự diễn biến, tự chuyển hóa trong nội bộ, từ đó thực hiện nghiêm túc tự soi, tự sửa, coi đó là trách nhiệm, danh dự của người chiến sĩ công an. Các thiết chế kiểm tra, giám sát, chấn chỉnh kỷ luật, kỷ cương được tăng cường; tổ chức bộ máy tiếp tục được đổi mới, sắp xếp tinh gọn. Thành lập các cơ quan của Ủy ban Kiểm tra thuộc Đảng ủy Công an các tỉnh, thành phố và một số đơn vị.
+
+[121/4356] 14/0-14-191.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-191.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-191 đây cũng là một quyết tâm rất lớn để tăng cường hơn nữa hiệu quả công tác kiểm tra giám sát, chủ động phòng chống suy thoái tiêu cực trong thời điểm mà Bộ Công an tiếp tục sắp xếp thu gọn tổ chức bộ máy ở bên trong.
+
+[122/4356] 14/0-14-192.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-192.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-192 công tác quản lý cán bộ đảng viên để chủ động phòng ngừa sai phạm ngăn chặn đẩy lùi sự suy thoái phòng chống tham nhũng lãng phí tiêu cực lợi ích nhóm. Tiếp tục triển khai kết luận 21 nói riêng và nghị quyết đại hội 13 nói chung về xây dựng chỉnh đốn đảng và hệ thống chính trị trong sạch vững mạnh nhiều nhiệm vụ giải pháp trọng tâm đã được đảng bộ công an trung ương quán triệt và quyết liệt triển khai xuống từng đảng bộ cơ sở đảng viên và cán bộ chiến sĩ đặc biệt đảng ủy công an trung ương
+
+[123/4356] 14/0-14-195.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-195.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-195 Triển khai kế hoạch của Đảng ủy Công an Trung ương về thực hiện Kết luận số 21 trong Công an nhân dân đi đôi với việc tăng cường...
+
+[124/4356] 14/0-14-196.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-196.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-196 nâng cao hiệu quả công tác kiểm tra, giám sát trong Công an nhân dân. Tập trung thực hiện các nhiệm vụ, giải pháp nâng cao năng lực lãnh đạo và xây dựng các tổ chức Đảng trong Công an nhân dân thực sự trong sạch, vững mạnh.
+
+[125/4356] 14/0-14-198.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-198.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-198 dưới lá cờ của Đảng, của Tổ quốc, Công an nhân dân Việt Nam
+
+[126/4356] 14/0-14-199.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-199.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-199 Là những thanh bảo kiếm, những tấm khiên xả thân vì nước, vì dân.
+
+[127/4356] 14/0-14-202.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-202.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-202 Trung tâm Kiểm soát bệnh tật tỉnh.
+
+[128/4356] 14/0-14-203.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-203.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-203 đơn vị thuộc Sở Y tế tỉnh Yên Bái với tội danh lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ quy định tại khoản 2 Điều 356 Bộ luật Hình sự do có liên quan tới việc mua kit xét nghiệm Covid-19 của Công ty Cổ phần Công nghệ Việt Á. Được biết trong năm 2020 và 2021, trước diễn biến phức tạp của dịch bệnh
+
+[129/4356] 14/0-14-204.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-204.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-204 Đối với dịch COVID-19, tỉnh Yên Bái đã giao cho ngành y tế mua sắm các hóa chất, sinh phẩm phục vụ công tác xét nghiệm COVID-19 với số tiền trên 4,8 tỷ đồng. Hiện vụ án đang...
+
+[130/4356] 14/0-14-205.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-205.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-205 Được lực lượng công an tỉnh Yên Bái tiếp tục điều tra làm rõ để xử lý nghiêm minh theo quy định của pháp luật.
+
+[131/4356] 14/0-14-208.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-208.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-208 Tại cơ quan công an, nghi phạm Việt khai nhận thuê nhận...
+
+[132/4356] 14/0-14-209.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-209.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-209 cách nhà nạn nhân sinh năm 1964 ngụ quận bình tân vài trăm mét để kinh doanh
+
+[133/4356] 14/0-14-210.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-210.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-210 Thường ngày, việc hay chạy thể dục buổi sáng và thường gặp nạn nhân.
+
+[134/4356] 14/0-14-212.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-212.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-212 Sau đó, Việt cho rằng nạn nhân khinh mình nghèo, vì vậy đã nảy sinh ý định sát hại nạn nhân và Việt đã chuẩn bị quần áo, ba lô, dao để gây án.
+
+[135/4356] 14/0-14-213.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-213.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-213 Sáng ngày 24 tháng 6, Việt mặc áo Grab mang theo dao đi tới trước căn biệt thự ở đường số 3A, khu phố 10, phường Bình Trị Đông B, quận Bình Tân.
+
+[136/4356] 14/0-14-215.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-215.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-215 Gây án xong rồi tẩu thoát khỏi hiện trường.
+
+[137/4356] 14/0-14-216.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-216.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-216 Quá trình này, Vượng vứt áo khoác xuống kênh rồi về căn nhà sinh hoạt như bình thường.
+
+[138/4356] 14/0-14-220.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-220.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-220 Chỉ trong 6 giờ đồng hồ, các lực lượng phòng chống ma túy Công an Điện Biên đã triệt phá thành công hai chuyên án ma túy, bóc gỡ đường dây ma túy xuyên quốc gia, bắt 4 đối tượng.
+
+[139/4356] 14/0-14-225.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-225.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-225 Các lực lượng do Phòng Cảnh sát điều tra tội phạm về ma túy Công an tỉnh Điện Biên chủ trì phối hợp với các phòng nghiệp vụ.
+
+[140/4356] 14/0-14-241.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-241.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-241 trong vụ án trộm cắp tài sản và tiêu thụ tài sản do người khác phạm tội mà có.
+
+[141/4356] 14/0-14-242.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-242.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-242 cô bị công an huyện Đông Anh bắt giữ.
+
+[142/4356] 14/0-14-245.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-245.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-245 Bọn em thiếu tiền nên nảy sinh ý định trộm cắp ở nhiều tỉnh thành khắp nơi, bọn em mua một cái kéo dài 1 mét.
+
+[143/4356] 14/0-14-246.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-246.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-246 không được cắt khóa cửa, khóa việt tiệp. Trước đó thì bọn em đi qua và thấy cứ thấy cửa kéo và tối bọn em...
+
+[144/4356] 14/0-14-247.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-247.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-247 Còn một lượt nữa thấy khóa vào bọn em đã thực hiện hành vi trộm cắp ở những cái quán
+
+[145/4356] 14/0-14-248.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-248.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-248 Em cùng trường với nhau ở trong một quán game và cũng hợp nhau về ở với nhau ở phòng trọ. Bọn em phân công nhiệm vụ là chia nhau ra làm một thằng vào cắt khóa và một thằng ở ngoài xe canh gác. Khi lấy xong thì bọn em về chia nhau vì hàng hóa điện thoại dễ tiêu thụ, với mức giá độ của mỗi chiếc điện thoại là tầm hai đến ba triệu đồng.
+
+[146/4356] 14/0-14-254.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-254.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-254 Hàng nguồn gốc của các em đến không rõ ràng có thể là trộm cắp. Mình sẽ chủ động xóa các em đi. Đối với em là em biết là nó đã sai trái với pháp luật rồi, mục đích là về lợi nhuận. Có chênh lệch một ít nữa thì mình nổi lòng tham lên.
+Hàng trăm chiếc điện thoại có giá trị lên tới hơn 340 triệu đồng là tăng vật của vụ án đã được lực lượng chức năng thu hồi.
+
+[147/4356] 14/0-14-255.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-255.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+
+Qwen yêu cầu kéo slider xác minh. Đã đưa Chrome lên màn hình chính.
+Hãy hoàn tất slider; script sẽ tự tiếp tục và không bỏ qua file hiện tại.
+
+Trình duyệt đã mở. Hãy bấm Log in và tự đăng nhập bằng Google/Gmail.
+Script sẽ tự chạy tiếp sau khi nhận ra đăng nhập (chờ tối đa 20 phút).
+Đã nhận ra phiên đăng nhập.
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-255.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-255 Điều đáng nói
+
+[148/4356] 14/0-14-262.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-262.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-262 và Công an thành phố Vinh, Nghệ An đã ra quyết định truy nã về tội lừa đảo chiếm đoạt tài sản.
+
+[149/4356] 14/0-14-264.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-264.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-264 Các đối tượng còn trẻ nhưng thủ đoạn, phương thức thủ đoạn rất manh động và có tính chất chuyên nghiệp.
+
+[150/4356] 14/0-14-265.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-265.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-265 Tuy nhiên thì bằng các biện pháp nghiệp vụ thì anh em...
+
+[151/4356] 14/0-14-266.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-266.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-266 Chúng tôi đã quyết tâm là bóc gỡ được cái đường dây này để giải quyết những cái tình hình an ninh trật tự trên địa bàn.
+
+[152/4356] 14/0-14-267.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-14-267.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-14-267 Hiện vụ việc đang được cơ quan huyện Đông Anh phối hợp với các đơn vị liên quan.
+
+[153/4356] 15/0-15-0.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-15-0.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-15-0 Ủy ban nhân dân Thành phố Hồ Chí Minh vừa giao cho các quận, huyện và sở ngành khẩn trương tập trung nguồn lực.
+
+[154/4356] 15/0-15-3.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-15-3.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-15-3 kênh rạch và tình trạng xả rác.
+
+[155/4356] 15/0-15-7.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-15-7.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-15-7 xâm hại đến hệ thống thoát nước kênh rạch và có giải pháp để hạn chế đến mức thấp nhất tình trạng xả rác xuống kênh rạch.
+
+[156/4356] 15/0-15-8.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-15-8.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+
+Trình duyệt đã mở. Hãy bấm Log in và tự đăng nhập bằng Google/Gmail.
+Script sẽ tự chạy tiếp sau khi nhận ra đăng nhập (chờ tối đa 20 phút).
+Đã nhận ra phiên đăng nhập.
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-15-8.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-15-8 Đồng thời chọn năm tuyến kênh rạch để giải quyết việc lấn chiếm hệ thống thoát nước kênh rạch và tình trạng xả rác.
+
+[157/4356] 16/0-16-4.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-16-4.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-16-4 Thưa quý vị, đối với giới công nghệ thì trong thời gian qua chưa bao giờ thuật ngữ Metaverse được nhắc đến nhiều như vậy. Metaverse hay có thể hiểu là vũ trụ ảo đang phát triển rất nhanh. Theo Bloomberg thì năm 2020 giá trị thị trường của Metaverse đã đạt gần 500 tỷ đô la Mỹ và có thể lên...
+
+[158/4356] 16/0-16-7.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-16-7.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-16-7 Chỉ trong năm ngoái, hơn 1.000 công ty Trung Quốc, bao gồm các tên tuổi lớn như Alibaba và Tencent, đã công bố hơn 10.000 nhãn hiệu liên quan đến metaverse.
+
+[159/4356] 16/0-16-17.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-16-17.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-16-17 Các nhà thiết kế được yêu cầu tạo ra
+
+[160/4356] 16/0-16-18.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-16-18.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-16-18 những bối cảnh sinh động và hấp dẫn với người dùng.
+
+[161/4356] 16/0-16-21.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-16-21.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-16-21 tỷ đô la mỹ là giá trị của thị trường metaverse của trung quốc trong những năm tới.
+
+[162/4356] 16/0-16-30.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-16-30.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-16-30 Khi hãng đang nghiên cứu các dòng chip xử lý phục vụ cho thiết bị thực tế ảo, Metaverse có hai thành phần chính là hạ tầng thiết bị phần cứng và các nội dung, dịch vụ số bên trong. Để đem lại trải nghiệm sống động cho người dùng, phần cứng phải được
+
+[163/4356] 16/0-16-31.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-16-31.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-16-31 Trang bị các chip xử lý mạnh như của chúng tôi. Có thể nói metaverse đang được xem là một trong những vùng đất mới mà ngành công nghệ Trung Quốc có thể tạo dựng vị thế. Giới chức Trung Quốc hiện còn...
+
+[164/4356] 18/0-18-0.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-18-0.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-18-0 theo quy định của pháp luật. Để đảm bảo an toàn, hết sức lưu ý quý vị tuyệt đối không nên có những hành động truy đuổi.
+
+[165/4356] 19/0-19-6.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-6.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-6 năm 2023 làm văn hóa ở
+
+[166/4356] 19/0-19-7.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-7.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-7 Việt Nam thì chúng ta không có một cái chính sách hỗ trợ cho các nhà đầu tư bởi vì làm văn hóa.
+
+[167/4356] 19/0-19-11.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-11.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-11 bỏ phí rất nhiều những cái thiết chế văn hóa do nhà nước
+
+[168/4356] 19/0-19-12.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-12.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-12 đầu tư nhưng lại hoạt động một cách thiếu hiệu quả.
+Vài năm trở lại đây, không thể phủ nhận sự nỗ lực của rất nhiều nghệ sĩ Việt Nam đã cập nhật xu thế, tận dụng mạng xã hội để bước ra thế giới với những video ca nhạc triệu view, tỷ view, với những bộ phim được mua kịch bản, nhiều tác phẩm hội họa gây được tiếng vang ở các buổi triển lãm quốc tế.
+
+[169/4356] 19/0-19-19.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-19.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-19 thì chúng ta cũng giàn trải những cái sự tài trợ đấy mà đôi khi không có cái đánh giá một cách gọi là chuyên nghiệp và vô tư ở các nước phát triển thì họ bao giờ họ cái tài trợ nguồn tài trợ đấy nó thường gọi là quỹ tức nó phải có một cái hội đồng để bỏ phiếu cho những cái dự án hoặc là họ xét duyệt những cái dự án
+
+[170/4356] 19/0-19-37.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-37.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-37 Phó Giáo sư, Tiến sĩ Bùi Hoài Sơn, Ủy viên Thường trực Ủy ban Văn hóa, Giáo dục của Quốc hội.
+
+[171/4356] 19/0-19-38.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-38.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-38 Vị khách mời thứ hai là đạo diễn Việt Tú đến từ Dream Studio.
+
+[172/4356] 19/0-19-52.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-52.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-52 Ngay trong khi họ nhìn thấy tiềm năng về một cái nền kinh tế mà để mà dùng từ chúng ta vẫn hay nói là có thể đi được nhiều chân ấy.
+
+[173/4356] 19/0-19-72.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-72.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-72 Cùng lúc đấy là Bi Rain đang đi hút thuốc.
+
+[174/4356] 19/0-19-73.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-73.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-73 Thì ngay lập tức là yêu cầu Korean Air là hỗ trợ về phương tiện vận chuyển.
+
+[175/4356] 19/0-19-75.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-75.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-75 và thông qua đó lan tỏa hình ảnh của đất nước Hàn Quốc.
+
+[176/4356] 19/0-19-83.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-83.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-83 Chúng ta có thể nhìn những người đi trước để đi tắt đón đầu.
+
+[177/4356] 19/0-19-84.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-84.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-84 Làm mọi thứ nó ngắn lại và đốt cháy giai đoạn.
+
+[178/4356] 19/0-19-86.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-86.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-86 Mới đây thì tôi thấy có một tin rất là đáng mừng hôm hội nghị về công nghiệp văn hóa.
+
+[179/4356] 19/0-19-88.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-88.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-88 giá là 30.000 tỷ
+
+[180/4356] 19/0-19-92.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-92.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-92 Ví dụ tôi vào trường Đại học Sân khấu Điện ảnh chẳng hạn.
+
+[181/4356] 19/0-19-93.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-93.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-93 Họ có một cái khoa.
+
+[182/4356] 19/0-19-108.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-108.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-108 thì tôi tin rằng đấy sẽ là những cái nguồn lực khổng lồ để mà chúng ta phát triển công nghiệp văn hóa theo một cái tốc độ mà tôi nghĩ là như tôi nói lúc nãy
+
+[183/4356] 19/0-19-120.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-120.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-120 Và đặc biệt đấy là cái quán tính của cái thời kỳ đó.
+
+[184/4356] 19/0-19-134.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-134.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-134 Thứ ba nữa là trong cái cách vận hành của chúng ta, những cái luật liên quan đến văn hóa chẳng hạn mới chỉ đưa ra các tuyên ngôn là chính thôi.
+
+[185/4356] 19/0-19-141.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-141.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-141 Tuy nhiên, khi chúng ta thiết kế chính sách thì các thiết kế chính sách của chúng ta mang tính tuyên ngôn ở chỗ là
+
+[186/4356] 19/0-19-144.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-144.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-144 thì tất cả những cái đó nó dẫn đến việc là bó buộc cái sự phát triển công nghiệp văn hóa của chúng ta
+
+[187/4356] 19/0-19-146.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-146.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-146 chứ chúng ta chưa thực sự là có những cái hành động cụ thể
+
+[188/4356] 19/0-19-149.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-149.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-149 Thời điểm khi mà tôi ở Mỹ đi học về, những cái năm khoảng 2000.
+
+[189/4356] 19/0-19-165.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-165.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-165 Đấy chính là Taylor Swift.
+
+[190/4356] 19/0-19-168.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-168.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-168 Chào bạn, tôi có thể giúp bạn chuyển ngữ âm thanh sang tiếng Việt. Tuy nhiên, hiện tại tôi chưa nhận được file âm thanh nào từ bạn. Bạn vui lòng:
+Tải lên file âm thanh (định dạng phổ biến như MP3, WAV, M4A...), hoặc
+Cung cấp đường link đến file âm thanh nếu nó được lưu trữ trực tuyến.
+Sau khi nhận được, tôi sẽ tiến hành chuyển ngữ và gửi lại bản ghi âm bằng tiếng Việt cho bạn.
+
+[191/4356] 19/0-19-169.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-169.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-169 Chào bạn, hiện tại tôi không thể trực tiếp nghe hoặc xử lý tệp âm thanh để phiên dịch. Tuy nhiên, nếu bạn cung cấp nội dung văn bản của đoạn ghi âm đó (bằng cách gõ lại hoặc dán vào đây), tôi sẽ ngay lập tức giúp bạn chuyển ngữ (dịch) sang tiếng Việt một cách chính xác và tự nhiên nhất.
+Bạn hãy gửi nội dung cần dịch nhé!
+
+[192/4356] 19/0-19-170.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-170.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-170 Chào bạn, hiện tại tôi chưa nhận được file âm thanh nào để chuyển đổi. Bạn vui lòng tải lên hoặc cung cấp link đến file âm thanh cần phiên dịch sang tiếng Việt nhé!
+
+[193/4356] 19/0-19-171.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-171.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+Đã lưu: 0-19-171 Chào bạn, hiện tại tôi không thể trực tiếp nghe hoặc xử lý file âm thanh để chuyển đổi thành văn bản.
+Tuy nhiên, bạn có thể:
+Mô tả nội dung hoặc gõ lại đoạn hội thoại mà bạn nghe được, tôi sẽ giúp bạn chỉnh sửa, dịch thuật hoặc tóm tắt sang tiếng Việt một cách chính xác nhất.
+Nếu bạn có sẵn bản ghi âm dạng văn bản thô (chưa đúng ngữ pháp/chính tả), hãy dán vào đây, tôi sẽ hiệu đính lại cho bạn.
+Bạn muốn thực hiện theo cách nào?
+
+[194/4356] 19/0-19-172.wav
+Model đang hiển thị: Qwen3.8-Max
+Đã chọn model Qwen3.5-Omni-Plus.
+Đã tải lên 0-19-172.wav.
+Đã gửi prompt; đang chờ Qwen trả lời...
+
+Qwen yêu cầu kéo slider xác minh. Đã đưa Chrome lên màn hình chính.
+Hãy hoàn tất slider; script sẽ tự tiếp tục và không bỏ qua file hiện tại.
